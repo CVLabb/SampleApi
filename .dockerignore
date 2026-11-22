@@ -1,0 +1,28 @@
+# .NET build outputs
+**/bin
+**/obj
+**/out
+
+# Visual Studio
+**/.vs
+**/*.user
+**/*.suo
+
+# VS Code
+**/.vscode
+
+# Git
+.git
+.gitignore
+
+# Docker
+**/Dockerfile*
+**/.dockerignore
+
+# .NET tooling
+.dotnet
+.Microsoft.DotNet.ImageBuilder
+
+# Documentation
+README.md
+LICENSE
