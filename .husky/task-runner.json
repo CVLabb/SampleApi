@@ -1,0 +1,17 @@
+{
+   "$schema": "https://alirezanet.github.io/Husky.Net/schema.json",
+   "tasks": [
+      {
+         "name": "dotnet-format",
+         "group": "pre-commit",
+         "command": "dotnet",
+         "args": ["format", "SampleApi.slnx", "--verify-no-changes"]
+      },
+      {
+         "name": "dotnet-test",
+         "group": "pre-commit",
+         "command": "dotnet",
+         "args": ["test", "--nologo", "--no-restore", "--verbosity", "minimal"]
+      }
+   ]
+}
