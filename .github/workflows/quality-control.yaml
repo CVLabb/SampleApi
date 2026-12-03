@@ -1,0 +1,27 @@
+name: Quality Control
+
+on:
+  pull_request:
+    branches:
+      - main
+      
+  workflow_dispatch:
+
+jobs:
+  quality-control:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Check formatting
+        run: dotnet format --verify-no-changes
+        
+      - name: Run unit tests
+        run: dotnet test
